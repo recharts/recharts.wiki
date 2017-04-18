@@ -2,4 +2,4 @@ If you use recharts, don't be shy – [edit this page!](https://github.com/recha
 
 # Sites
 
-* [阿里指数](https://alizs.taobao.com/)
+* ![阿里指数](http://img.alicdn.com/tfs/TB1T0rvQFXXXXXnXFXXXXXXXXXX-300-100.png)[阿里指数](https://alizs.taobao.com/)
