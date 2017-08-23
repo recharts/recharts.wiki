@@ -5,3 +5,4 @@ If you use recharts, don't be shy – [edit this page!](https://github.com/recha
 
 * ![阿里指数](http://img.alicdn.com/tfs/TB1T0rvQFXXXXXnXFXXXXXXXXXX-300-100.png)[阿里指数](https://alizs.taobao.com/)
 * ![HoopHubs篮圈](http://community.hoophubs.com/uploads/default/original/1X/222c14675d49c3b8a2586ac9f58fc58a3a9a84d2.jpeg)[HoopHubs篮圈](http://www.hoophubs.com/)
+* ![Fyndiq](https://media.fyndiq.se/upload/press/logo-fyndiq-3-1.png)
