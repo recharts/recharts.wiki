@@ -10,4 +10,3 @@ If you use recharts, don't be shy – [edit this page!](https://github.com/recha
 * ![Tracktl](https://res.cloudinary.com/jukeo-net/image/upload/c_pad,h_100,q_100,w_300/v1509094068/logo-w_copie_tiweid.png)[Tracktl](https://www.tracktl.com/)
 * ![demistologo](https://user-images.githubusercontent.com/15967181/32991200-9ce4f902-cd3f-11e7-9e05-a86ebabb151c.jpeg)[Demisto](https://www.demisto.com/)
 * [ahrefs](https://ahrefs.com/)
-* ![Rebla](https://s3.eu-central-1.amazonaws.com/boka-objekt/rebla/logo.png)[Rebla](http://boka-objekt.se/)
