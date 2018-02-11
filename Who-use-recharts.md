@@ -4,9 +4,17 @@ If you use recharts, don't be shy – [edit this page!](https://github.com/recha
 
 
 * ![阿里指数](http://img.alicdn.com/tfs/TB1T0rvQFXXXXXnXFXXXXXXXXXX-300-100.png)[阿里指数](https://alizs.taobao.com/)
+
 * ![HoopHubs篮圈](http://community.hoophubs.com/uploads/default/original/1X/222c14675d49c3b8a2586ac9f58fc58a3a9a84d2.jpeg)[HoopHubs篮圈](http://www.hoophubs.com/)
+
 * ![Fyndiq](https://media.fyndiq.se/upload/press/logo-fyndiq-3-1.png)[Fyndiq](//fyndiq.se)
-* ![chayns®](http://tobit.com/graphic/chayns/chayns_logo.png)[chayns®](https://de.tobit.software/mostwanted)* ![Tracktl](https://res.cloudinary.com/jukeo-net/image/upload/c_pad,h_100,q_100,w_300/v1509094068/logo-w_copie_tiweid.png)[Tracktl](https://www.tracktl.com/)
+
+* ![chayns®](http://tobit.com/graphic/chayns/chayns_logo.png)[chayns®](https://de.tobit.software/mostwanted)
+
+* ![Tracktl](https://res.cloudinary.com/jukeo-net/image/upload/c_pad,h_100,q_100,w_300/v1509094068/logo-w_copie_tiweid.png)[Tracktl](https://www.tracktl.com/)
+
 * ![demistologo](https://user-images.githubusercontent.com/15967181/32991200-9ce4f902-cd3f-11e7-9e05-a86ebabb151c.jpeg)[Demisto](https://www.demisto.com/)
-* [ahrefs](https://ahrefs.com/)
+
+* <img width="300" alt="ahrefs" src="https://cdn.ahrefs.com/images/ahrefs-logo.jpg">[ahrefs](https://ahrefs.com/)
+
 * ![Rebla](https://s3.eu-central-1.amazonaws.com/boka-objekt/rebla/logo.png)[Rebla](http://boka-objekt.se/)
