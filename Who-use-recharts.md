@@ -2,6 +2,7 @@ If you use recharts, don't be shy – [edit this page!](https://github.com/recha
 
 # Sites
 
+* ![CineSend](https://bitcinestorageaccount.blob.core.windows.net/cinesend-assets/logos/cinesend_recharts_logo.png)[CineSend](https://cinesend.com/)
 
 * ![阿里指数](http://img.alicdn.com/tfs/TB1T0rvQFXXXXXnXFXXXXXXXXXX-300-100.png)[阿里指数](https://alizs.taobao.com/)
 
