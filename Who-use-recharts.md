@@ -24,4 +24,4 @@ If you use recharts, don't be shy – [edit this page!](https://github.com/recha
 
 * ![Yety](https://s3-us-west-2.amazonaws.com/yety-app/social/yety-recharts.png)[Yety](http://yety.io)
 
-* ![Metric.ai](http://metric.ai/files/brand/logo/logo_light_borderless_w600.png)[Metric.ai](https://www.metric.ai)
+* ![Metric.ai](https://www.metric.ai/files/brand/logo/metric-ai-300x100-light.png)[Metric.ai](https://www.metric.ai)
