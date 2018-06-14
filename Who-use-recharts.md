@@ -28,4 +28,4 @@ If you use recharts, don't be shy – [edit this page!](https://github.com/recha
 
 * ![ObjectSpectrum](http://media-objectspectrum.com.s3.amazonaws.com/ObjectSpectrum-LogoTrans300x100.png)[ObjectSpectrum](http://www.objectspectrum.com)
 
-* ![Hiration](https://www.hiration.com/blog/content/images/2018/02/hiration_blog-1.png)[Hiration](https://www.hiration.com)
+* ![Hiration](https://www.hiration.com/static/img/hiration_resume/hiration_logo.png)[Hiration](https://www.hiration.com)
