@@ -27,3 +27,5 @@ If you use recharts, don't be shy – [edit this page!](https://github.com/recha
 * ![Metric.ai](https://www.metric.ai/files/brand/logo/metric-ai-300x100-light.png)[Metric.ai](https://www.metric.ai)
 
 * ![ObjectSpectrum](http://media-objectspectrum.com.s3.amazonaws.com/ObjectSpectrum-LogoTrans300x100.png)[ObjectSpectrum](http://www.objectspectrum.com)
+
+* ![Hiration](https://www.hiration.com/blog/content/images/2018/02/hiration_blog-1.png)[Hiration](https://www.hiration.com)
