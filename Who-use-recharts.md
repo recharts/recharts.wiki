@@ -32,4 +32,4 @@ If you use recharts, don't be shy – [edit this page!](https://github.com/recha
 
 * ![Hiration](https://www.hiration.com/blog/content/images/2018/06/hiration_white_logo_recharts.png)[Hiration](https://www.hiration.com)
 
-* ![Swapcard](https://cdn-api.swapcard.com/public/images/f7fea5c03dcf0fb7aaf5812f94a7958ef37a2fb0.png)[Swapcard](https://www.swapcard.com)
+* ![Swapcard](https://cdn-api.swapcard.com/public/images/458607456923f6049f165388d02a822673b9aede.png)[Swapcard](https://www.swapcard.com)
