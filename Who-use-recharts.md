@@ -31,3 +31,5 @@ If you use recharts, don't be shy – [edit this page!](https://github.com/recha
 * ![ObjectSpectrum](http://media-objectspectrum.com.s3.amazonaws.com/ObjectSpectrum-LogoTrans300x100.png)[ObjectSpectrum](http://www.objectspectrum.com)
 
 * ![Hiration](https://www.hiration.com/blog/content/images/2018/06/hiration_white_logo_recharts.png)[Hiration](https://www.hiration.com)
+
+* ![Swapcard](https://www.sival-angers.com/media/logo_swapcard_officiel_hd_600x300__043780400_1029_05012018.png)[Hiration](https://www.swapcard.com)
