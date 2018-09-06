@@ -30,6 +30,6 @@ If you use recharts, don't be shy – [edit this page!](https://github.com/recha
 
 * ![ObjectSpectrum](http://media-objectspectrum.com.s3.amazonaws.com/ObjectSpectrum-LogoTrans300x100.png)[ObjectSpectrum](http://www.objectspectrum.com)
 
-* ![Hiration](https://www.hiration.com/blog/content/images/2018/06/hiration_white_logo_recharts.png)[Hiration](https://www.hiration.com)
-
 * ![Swapcard](https://cdn-api.swapcard.com/public/images/458607456923f6049f165388d02a822673b9aede.png)[Swapcard](https://www.swapcard.com)
+
+* ![Hiration](https://www.hiration.com/blog/content/images/2018/06/hiration_white_logo_recharts.png)[Hiration](https://www.hiration.com)
