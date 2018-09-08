@@ -33,3 +33,5 @@ If you use recharts, don't be shy – [edit this page!](https://github.com/recha
 * ![Swapcard](https://cdn-api.swapcard.com/public/images/458607456923f6049f165388d02a822673b9aede.png)[Swapcard](https://www.swapcard.com)
 
 * ![Hiration](https://www.hiration.com/blog/content/images/2018/06/hiration_white_logo_recharts.png)[Hiration](https://www.hiration.com)
+
+* ![Punto](https://www.puntocasadebolsa.mx/Portal/publicoNuevo/img/logo.png)[Punto](https://www.puntocasadebolsa.mx)
