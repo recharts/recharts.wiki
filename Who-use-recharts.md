@@ -35,3 +35,5 @@ If you use recharts, don't be shy – [edit this page!](https://github.com/recha
 * ![Hiration](https://www.hiration.com/blog/content/images/2018/06/hiration_white_logo_recharts.png)[Hiration](https://www.hiration.com)
 
 * ![Punto](https://www.puntocasadebolsa.mx/Portal/publicoNuevo/img/logo.png)[Punto](https://www.puntocasadebolsa.mx)
+
+* ![Apxor](https://www.apxor.com/new/images/logo.png)[Apxor](https://www.apxor.com)
