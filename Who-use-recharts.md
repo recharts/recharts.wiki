@@ -37,3 +37,5 @@ If you use recharts, don't be shy – [edit this page!](https://github.com/recha
 * ![Punto](https://www.puntocasadebolsa.mx/Portal/publicoNuevo/img/logo.png)[Punto](https://www.puntocasadebolsa.mx)
 
 * ![Apxor](https://www.apxor.com/new/images/logo.png)[Apxor](https://www.apxor.com)
+
+* ![Guilded](https://www.guilded.gg/asset/Logos/logomark_wordmark/Black/Guilded_Logomark_Wordmark_Black.png)[Guilded](https://www.guilded.gg)
