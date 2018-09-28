@@ -8,8 +8,6 @@ If you use recharts, don't be shy – [edit this page!](https://github.com/recha
 
 * ![Ledgy](https://cdn.ledgy.com/img/logo.png)[Ledgy](https://www.ledgy.com/)
 
-* ![HoopHubs篮圈](http://community.hoophubs.com/uploads/default/original/1X/222c14675d49c3b8a2586ac9f58fc58a3a9a84d2.jpeg)[HoopHubs篮圈](http://www.hoophubs.com/)
-
 * ![Fyndiq](https://media.fyndiq.se/upload/press/logo-fyndiq-3-1.png)[Fyndiq](//fyndiq.se)
 
 * ![chayns®](http://tobit.com/graphic/chayns/chayns_logo.png)[chayns®](https://de.tobit.software/mostwanted)
