@@ -42,3 +42,5 @@ If you use recharts, don't be shy – [edit this page!](https://github.com/recha
 * ![Shortwave](https://www.goshortwave.com/assets/images/raster/logo-with-text-300x100.png)[Shortwave](https://www.goshortwave.com)
 
 * ![Precognitive](https://precognitive.io/wp-content/uploads/2016/08/logo-gray.png)[Precognitive](https://precognitive.io)
+
+* ![emojicom](https://cdn.emojicom.io/brand/logo/emojicom-logo-300x150.png)[emojicom.io](https://emojicom.io)
