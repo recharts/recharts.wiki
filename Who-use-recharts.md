@@ -46,3 +46,5 @@ If you use recharts, don't be shy – [edit this page!](https://github.com/recha
 * ![emojicom](https://cdn.emojicom.io/brand/logo/emojicom-logo-300x150.png)[emojicom.io](https://emojicom.io)
 
 * ![Unspent](https://user-images.githubusercontent.com/2307365/51130554-870ecd80-182d-11e9-9852-1ba78afada33.png)[Unspent](https://unspent.io)
+
+* ![redirection.io](https://redirection.io/images/redirectionio-logo.svg)[redirection.io](https://redirection.io)
