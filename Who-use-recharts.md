@@ -25,8 +25,6 @@ If you use recharts, don't be shy – [edit this page!](https://github.com/recha
 
 * ![Yety](https://s3-us-west-2.amazonaws.com/yety-app/social/yety-recharts.png)[Yety](http://yety.io)
 
-* ![Metric.ai](https://www.metric.ai/files/brand/logo/metric-ai-300x100-light.png)[Metric.ai](https://www.metric.ai)
-
 * ![ObjectSpectrum](http://media-objectspectrum.com.s3.amazonaws.com/ObjectSpectrum-LogoTrans300x100.png)[ObjectSpectrum](http://www.objectspectrum.com)
 
 * ![Swapcard](https://cdn-api.swapcard.com/public/images/458607456923f6049f165388d02a822673b9aede.png)[Swapcard](https://www.swapcard.com)
