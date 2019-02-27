@@ -1,7 +1,7 @@
 If you use recharts, don't be shy – [edit this page!](https://github.com/recharts/recharts/wiki/Who-use-recharts/_edit)
 
 # Sites
-* ![moonshotinsights.io](https://i.imgur.com/8n5Xjd0.png)[moonshotinsights.io](https://moonshotinsights.io/)
+* ![Moonshot Insights](https://i.imgur.com/8n5Xjd0.png)[Moonshot Insights](https://moonshotinsights.io/)
 
 * ![Exply.io](https://exply.io/_Resources/Persistent/6c741e3cb5e346743c26a175b209eaaa0aecd227/Exply_logo_v2_recharts.png) [Exply.io](https://exply.io)
 
