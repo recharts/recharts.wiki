@@ -48,3 +48,5 @@ If you use recharts, don't be shy – [edit this page!](https://github.com/recha
 * ![redirection.io](https://redirection.io/images/redirectionio-logo.svg)[redirection.io](https://redirection.io)
 
 * ![truehome.hk](https://truehome.hk/static/logo300x100.png)[True Home](https://truehome.hk)
+
+* ![Storebox](https://s3.eu-central-1.amazonaws.com/storebox-public/storebox_logo_300x100.png)[Storebox](https://www.store.me/en/)
