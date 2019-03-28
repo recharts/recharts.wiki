@@ -52,3 +52,5 @@ If you use recharts, don't be shy – [edit this page!](https://github.com/recha
 * ![truehome.hk](https://truehome.hk/static/logo300x100.png)[True Home](https://truehome.hk)
 
 * ![Storebox](https://s3.eu-central-1.amazonaws.com/storebox-public/storebox_logo_300x100.png)[Storebox](https://www.store.me/en/)
+
+* ![Yaguara](https://assets.website-files.com/5bb2f0c1a87bf55a5b18cc0b/5bb309005ad1526400188d1d_logo.svg)[Yaguara](https://yaguara.co)
