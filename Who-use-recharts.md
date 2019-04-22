@@ -56,3 +56,5 @@ If you use recharts, don't be shy – [edit this page!](https://github.com/recha
 * ![Yaguara](https://assets.website-files.com/5bb2f0c1a87bf55a5b18cc0b/5bb309005ad1526400188d1d_logo.svg)[Yaguara](https://yaguara.co)
 
 * ![Hyperping](https://d33wubrfki0l68.cloudfront.net/a396e278fd2ffb4fb76ca9655c25c81c62b70c1a/23ed5/static/logo-march-2019-848ec84803ae7961776893efa24cb9e6.png)[Yaguara](https://hyperping.io)
+
+* ![Independent Software](http://www.independent-software.com/share/independent-software-logo-640x294.jpg)[Independent Software](http://www.independent-software.com)
