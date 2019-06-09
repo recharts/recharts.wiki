@@ -60,3 +60,6 @@ If you use recharts, don't be shy – [edit this page!](https://github.com/recha
 * ![Independent Software](http://www.independent-software.com/share/independent-software-logo-640x294.jpg)[Independent Software](http://www.independent-software.com)
 
 * ![SPOT](https://s3.amazonaws.com/spot-resources/logospot.png)[SPOT](http://www.spotcloud.io/)
+
+* ![FinXtree](https://miro.medium.com/fit/c/256/256/2*wsEppE3zUGaFXaAUTzptjg.png)[FinXtree](https://www.finxtree.com/)
+
