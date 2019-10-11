@@ -63,3 +63,5 @@ If you use recharts, don't be shy – [edit this page!](https://github.com/recha
 
 * ![FinXtree](https://miro.medium.com/fit/c/256/256/2*wsEppE3zUGaFXaAUTzptjg.png)[FinXtree](https://www.finxtree.com/)
 
+* ![Uber Eats](https://storage.googleapis.com/ubereats/UE-FB-Post.png)[Uber Eats](https://www.ubereats.com)
+
