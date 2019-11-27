@@ -5,6 +5,8 @@ If you use recharts, don't be shy – [edit this page!](https://github.com/recha
 
 * ![Exply.io](https://exply.io/_Resources/Persistent/6c741e3cb5e346743c26a175b209eaaa0aecd227/Exply_logo_v2_recharts.png) [Exply.io](https://exply.io)
 
+* ![getshoutout.com](https://getshoutout.com/4bf8e242ce8808dfe8c1393a0abb48e8-300.png) [ShoutOUT](https://getshoutout.com)
+
 * ![CineSend](https://bitcinestorageaccount.blob.core.windows.net/cinesend-assets/logos/cinesend_recharts_logo.png)[CineSend](https://cinesend.com/)
 
 * ![阿里指数](http://img.alicdn.com/tfs/TB1T0rvQFXXXXXnXFXXXXXXXXXX-300-100.png)[阿里指数](https://alizs.taobao.com/)
