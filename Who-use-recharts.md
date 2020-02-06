@@ -1,7 +1,7 @@
 If you use recharts, don't be shy – [edit this page!](https://github.com/recharts/recharts/wiki/Who-use-recharts/_edit)
 
 # Sites
-* ![Central Asian Cellular Forum](https://www.3gca.org/wp-content/uploads/2018/07/3GCA-logo.png)[Central Asian Cellular Forum](https://www.3gca.org/)
+* ![Central Asian Cellular Forum](https://i.imgur.com/5OWKKQ0.png)[Central Asian Cellular Forum](https://www.3gca.org/)
 
 * ![Moonshot Insights](https://i.imgur.com/8n5Xjd0.png)[Moonshot Insights](https://moonshotinsights.io/)
 
