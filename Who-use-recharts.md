@@ -73,3 +73,5 @@ If you use recharts, don't be shy – [edit this page!](https://github.com/recha
 [NewFangled Vision](https://newfangled.io)
 
 * ![COVID19.PINK](https://i.imgur.com/oPCNKwH.png)[COVID19.PINK](https://covid19.pink/)
+
+* ![Cashbasic](https://images2.imgbox.com/1f/65/UdZP80N7_o.jpg)[Cashbasic](https://www.cashbasic.com/)
