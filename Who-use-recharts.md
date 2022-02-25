@@ -78,3 +78,5 @@ If you use recharts, don't be shy – [edit this page!](https://github.com/recha
 * ![Cashbasic](https://images2.imgbox.com/1f/65/UdZP80N7_o.jpg)[Cashbasic](https://www.cashbasic.com/)
 
 * ![ViTeach](https://i.imgur.com/PwfzODx.png)[ViTeach](https://www.viteach.de)
+
+* ![Instacart](https://www.instacart.com/assets/beetstrap/brand/instacart-logo-color-4db9d81ca0b7638befdc4bd331f64a2633df790c0b55ef627c99b1ba77af72b7.svg)[Instacart](https://instacart.com)
