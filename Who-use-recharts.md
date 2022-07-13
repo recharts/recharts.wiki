@@ -26,8 +26,6 @@ If you use recharts, don't be shy – [edit this page!](https://github.com/recha
 
 * <img width="300" alt="ahrefs" src="https://cdn.ahrefs.com/images/ahrefs-logo.jpg">[ahrefs](https://ahrefs.com/)
 
-* ![Navirec](https://navirec.com/wp-content/uploads/2021/01/logo__navirec.svg)[Navirec](https://navirec.com/)
-
 * ![Rebla](https://s3.eu-central-1.amazonaws.com/boka-objekt/rebla/logo.png)[Rebla](http://rebla.se/)
 
 * ![Squadlytics](https://s3.amazonaws.com/squad-static/recharts-logo.png)[Squadlytics](https://squadlytics.com)
