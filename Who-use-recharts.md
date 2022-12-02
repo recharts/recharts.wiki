@@ -2,6 +2,7 @@ If you use recharts, don't be shy – [edit this page!](https://github.com/recha
 
 # Sites
 * ![Papercups](https://papercups.io/papercups-v2.svg)[Papercups](https://papercups.io/)
+
 * ![Central Asian Cellular Forum](https://i.imgur.com/5OWKKQ0.png)[Central Asian Cellular Forum](https://www.3gca.org/)
 
 * ![Moonshot Insights](https://i.imgur.com/8n5Xjd0.png)[Moonshot Insights](https://moonshotinsights.io/)
@@ -25,6 +26,8 @@ If you use recharts, don't be shy – [edit this page!](https://github.com/recha
 * ![demistologo](https://user-images.githubusercontent.com/15967181/32991200-9ce4f902-cd3f-11e7-9e05-a86ebabb151c.jpeg)[Demisto](https://www.demisto.com/)
 
 * <img width="300" alt="ahrefs" src="https://cdn.ahrefs.com/images/ahrefs-logo.jpg">[ahrefs](https://ahrefs.com/)
+
+* <img width="300" alt="formbricks" src="https://formbricks.com/_next/static/media/footerlogo.e272c0f1.svg">[formbricks](https://formbricks.com/)
 
 * ![Rebla](https://s3.eu-central-1.amazonaws.com/boka-objekt/rebla/logo.png)[Rebla](http://rebla.se/)
 
