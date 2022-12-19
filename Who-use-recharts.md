@@ -13,8 +13,6 @@ If you use recharts, don't be shy – [edit this page!](https://github.com/recha
 
 * ![CineSend](https://bitcinestorageaccount.blob.core.windows.net/cinesend-assets/logos/cinesend_recharts_logo.png)[CineSend](https://cinesend.com/)
 
-* ![阿里指数](http://img.alicdn.com/tfs/TB1T0rvQFXXXXXnXFXXXXXXXXXX-300-100.png)[阿里指数](https://alizs.taobao.com/)
-
 * ![Ledgy](https://cdn.ledgy.com/img/logo.png)[Ledgy](https://www.ledgy.com/)
 
 * ![Fyndiq](https://media.fyndiq.se/upload/press/logo-fyndiq-3-1.png)[Fyndiq](//fyndiq.se)
