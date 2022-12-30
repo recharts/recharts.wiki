@@ -1,4 +1,4 @@
-##Welcome to the recharts wiki!
+## Welcome to the recharts wiki!
 
 ### Why is my build breaking in 2.1.13 and 2.1.14?
 - d3 upgraded their libraries to be ESM only - this means that any consumer of recharts that upgraded to these patch versions of recharts that used jest or next in their projects also broke as those libraries don't support ESM. We reverted this change in 2.1.15+ due to breaking our consumers.
