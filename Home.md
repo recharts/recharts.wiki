@@ -13,7 +13,7 @@
 ### Why did you remove d3 from your package.json? What is `victory-vendor`?
 - recharts is still very much built on d3 libraries. Please see the two questions above this one. We had to be able to upgrade d3 to avoid [security vulnerabilities](https://github.com/recharts/recharts/issues/3012) without breaking our consumers. 
 - `victory-vendor` is a commonjs proxy to d3@latest published by the victory team. This allowed us to upgrade d3 without breaking those using jest or next.
-- what is next? Recharts must monitor `victory-vendor` as well as the `d3` libraries. Recharts (and the ecosystem) may get to a point where we will have to require support for ESM. In that case we will use `d3`@latest and release a new major version.
+- **what is next?** Recharts must monitor `victory-vendor` as well as the `d3` libraries. Recharts (and the ecosystem) may get to a point where we will have to require support for ESM. In that case we will use `d3`@latest and release a new major version.
 
 ### Is recharts actively maintained?
 - The original creators of recharts have been extremely busy and haven't had time to spend on this library which has grown increasingly popular. As of December 2022 [some contributors have come on board and started making changes](https://github.com/recharts/recharts/discussions/2970). Most members are contributing out of their own time and effort, we ask that you please be mindful of that while we try to solve some of the pressing issues in the library.
