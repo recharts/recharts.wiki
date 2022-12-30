@@ -1,5 +1,6 @@
 ## Welcome to the recharts wiki!
 
+## FAQ
 ### Why is my build breaking in 2.1.13 and 2.1.14?
 - d3 upgraded their libraries to be ESM only - this means that any consumer of recharts that upgraded to these patch versions of recharts that used jest or next in their projects also broke as those libraries don't support ESM. We reverted this change in 2.1.15+ due to breaking our consumers.
 
@@ -8,3 +9,6 @@
 - A non-breaking change is being worked on by replacing `d3` libraries with `victory-vendor/d3-*`. Please see this [blogpost from victory](https://formidable.com/blog/2022/victory-esm/) about them facing this issue and open sources a cjs solution to the problem.
   - `victory-vendor` takes some select d3 libraries at their latest -> converts them from ESM to CJS -> then adds them back to npm. This is what we are using to prevent breaking our consumers.
 - [PR for vulnerability fix](https://github.com/recharts/recharts/pull/3120)
+
+### Is recharts actively maintained?
+- The original creators of recharts have been extremely busy and haven't had time to spend on this library which has grown increasingly popular. As of December 2022 [some contributors have come on board and started making changes](https://github.com/recharts/recharts/discussions/2970). Most members are contributing out of their own time and effort, we ask that you please be mindful of that while we try to solve some of the pressing issues in the library.
