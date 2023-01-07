@@ -1,4 +1,4 @@
-If you use recharts, don't be shy – [edit this page!](https://github.com/recharts/recharts/wiki/Who-use-recharts/_edit)
+If you use recharts, don't be shy – [edit this page!](https://github.com/recharts/recharts/wiki/Who-uses-recharts%3F/_edit)
 
 # Sites
 * ![Papercups](https://papercups.io/papercups-v2.svg)[Papercups](https://papercups.io/)
