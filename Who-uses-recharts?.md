@@ -2,7 +2,7 @@ If you use recharts, don't be shy – [edit this page!](https://github.com/recha
 
 # Sites
 
-* ![Climate Change Tracker](https://cdn.climatechangetracker.org/embed/cct_logo_embed.png)[Climate Change Tracker](https://climatechangetracker.org/)
+* ![Climate Change Tracker](https://cdn.climatechangetracker.org/embed/cct_logo_recharts_page_300x100.png)[Climate Change Tracker](https://climatechangetracker.org/)
 
 * ![Papercups](https://papercups.io/papercups-v2.svg)[Papercups](https://papercups.io/)
 
