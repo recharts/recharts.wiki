@@ -1,6 +1,7 @@
 If you use recharts, don't be shy – [edit this page!](https://github.com/recharts/recharts/wiki/Who-uses-recharts%3F/_edit)
 
 # Sites
+* ![Last9.io](https://last9.github.io/assets/Last9.io_Logo_300px.png)[Last9.io](https://last9.io)
 
 * ![Climate Change Tracker](https://cdn.climatechangetracker.org/embed/cct_logo_recharts_page_300x100.png)[Climate Change Tracker](https://climatechangetracker.org/)
 
