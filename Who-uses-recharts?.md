@@ -2,7 +2,7 @@ If you use recharts, don't be shy – [edit this page!](https://github.com/recha
 
 # Sites
 
-* ![Tremor](https://www.tremor.so/logo-storage)[Tremor](https://www.tremor.so)
+* ![Tremor](https://www.tremor.so/logo_rechart_website.svg)[Tremor](https://www.tremor.so)
 
 * ![Last9.io](https://last9.github.io/assets/Last9.io_Logo_300px.png)[Last9.io](https://last9.io)
 
