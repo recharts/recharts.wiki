@@ -2,8 +2,6 @@ If you use recharts, don't be shy – [edit this page!](https://github.com/recha
 
 # Sites
 
-* ![Tremor](https://drive.google.com/file/d/16vM7VMN_uTomk1prSq0T2sFvxoivDPvi/view?usp=share_link)[Tremor](https://www.tremor.so)
-
 * ![Last9.io](https://last9.github.io/assets/Last9.io_Logo_300px.png)[Last9.io](https://last9.io)
 
 * ![Climate Change Tracker](https://cdn.climatechangetracker.org/embed/cct_logo_recharts_page_300x100.png)[Climate Change Tracker](https://climatechangetracker.org/)
