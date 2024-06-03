@@ -10,6 +10,8 @@ If you use recharts, don't be shy – [edit this page!](https://github.com/recha
 
 * ![Papercups](https://papercups.io/papercups-v2.svg)[Papercups](https://papercups.io/)
 
+* ![Procol](https://app.procol.in/assets/procol-logo-verification-rmxHoRB1.svg)[Procol](https://www.procol.io/)
+
 * ![Central Asian Cellular Forum](https://i.imgur.com/5OWKKQ0.png)[Central Asian Cellular Forum](https://www.3gca.org/)
 
 * ![Moonshot Insights](https://i.imgur.com/8n5Xjd0.png)[Moonshot Insights](https://moonshotinsights.io/)
