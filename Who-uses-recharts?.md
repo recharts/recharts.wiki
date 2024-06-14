@@ -2,7 +2,7 @@ If you use recharts, don't be shy – [edit this page!](https://github.com/recha
 
 # Sites
 
-* ![Tremor](https://www.tremor.so/logo_rechart_website.svg)[Tremor](https://www.tremor.so)
+* ![Tremor](https://www.tremor.so)
 
 * ![Marblism](https://i.imgur.com/EmSpVgY.png)[Marblism](https://www.marblism.com/)
 
