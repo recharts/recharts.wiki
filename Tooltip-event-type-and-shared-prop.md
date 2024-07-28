@@ -23,3 +23,5 @@ Now charts have an opinion on what they allow. What are the supported tooltip mo
 | FunnelChart    | ✅ Yes             | ❌ No              |
 | Treemap        | ❌ No              | ✅ Yes             |
 | SankeyChart    | ❌ No              | ✅ Yes             |
+| SunburstChart  | ✅ Yes             | ❌ No              |
+
