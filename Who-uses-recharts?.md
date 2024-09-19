@@ -5,6 +5,7 @@ If you use recharts, don't be shy – [edit this page!](https://github.com/recha
 | Project/Company    | Logo |
 | -------- | ------- |
 | [Tremor](https://www.tremor.so)  |   |
+| [Javidaan](https://javidaan.com) |   |
 | [Marblism](https://www.marblism.com/) | ![Marblism](https://i.imgur.com/EmSpVgY.png)    |
 | [Last9.io](https://last9.io)  | ![Last9.io](https://last9.github.io/assets/Last9.io_Logo_300px.png)   |
 | [Climate Change Tracker](https://climatechangetracker.org/) | ![Climate Change Tracker](https://cdn.climatechangetracker.org/embed/cct_logo_recharts_page_300x100.png)  |
