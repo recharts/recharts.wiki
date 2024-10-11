@@ -41,6 +41,8 @@ If you use recharts, don't be shy – [edit this page!](https://github.com/recha
 
 * ![Rebla](https://s3.eu-central-1.amazonaws.com/boka-objekt/rebla/logo.png)[Rebla](http://rebla.se/)
 
+* ![Reflex](https://reflex-dev-assets.s3.us-west-2.amazonaws.com/ReflexLogo300x100.png)[Reflex](https://reflex.dev)
+
 * ![Squadlytics](https://s3.amazonaws.com/squad-static/recharts-logo.png)[Squadlytics](https://squadlytics.com)
 
 * ![Yety](https://s3-us-west-2.amazonaws.com/yety-app/social/yety-recharts.png)[Yety](http://yety.io)
