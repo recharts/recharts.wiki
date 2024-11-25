@@ -53,3 +53,4 @@ If you use recharts, don't be shy – [edit this page!](https://github.com/recha
 | [ViTeach](https://www.viteach.de) | ![ViTeach](https://i.imgur.com/PwfzODx.png) |
 | [Instacart](https://instacart.com) | ![Instacart](https://www.instacart.com/assets/beetstrap/brand/instacart-logo-color-4db9d81ca0b7638befdc4bd331f64a2633df790c0b55ef627c99b1ba77af72b7.svg) |
 | [Trepp, Inc.](https://www.trepp.com/) | ![Trepp, Inc.](https://www.trepp.com/hs-fs/hub/157783/file-1446125634-png/Images1/Logo_for_Hubspot_Pages.png) |
+| [schwab-client-js](https://www.npmjs.com/package/schwab-client-js) | Create real-time streaming financial dashboards with recharts! |
