@@ -1,8 +1,12 @@
 ## Welcome to the recharts wiki!
 
-## Storybook (WIP)
+## Storybook
 
-We are attempting to use Storybook as a place to deploy and update Recharts documentation - [Storybook link](https://63da8268a0da9970db6992aa-srbatovpky.chromatic.com/)
+We are using Storybook as a place to deploy and update Recharts documentation - [Storybook link](https://recharts.org/en-US/storybook/).
+
+There is also API documentation available on https://recharts.org/en-US/api, and examples on https://recharts.org/en-US/examples.
+
+The https://github.com/recharts/recharts/issues tab also has a large amount of answered (and unanswered) questions, so you may find inspiration there too.
 
 ## FAQ
 ### Why is my build breaking in 2.1.13 and 2.1.14?
@@ -20,4 +24,7 @@ We are attempting to use Storybook as a place to deploy and update Recharts docu
 - **what is next?** Recharts must monitor `victory-vendor` as well as the `d3` libraries. Recharts (and the ecosystem) may get to a point where we will have to require support for ESM. In that case we will use `d3`@latest and release a new major version.
 
 ### Is recharts actively maintained?
-- The original creators of recharts have been extremely busy and haven't had time to spend on this library which has grown increasingly popular. As of December 2022 [some contributors have come on board and started making changes](https://github.com/recharts/recharts/discussions/2970). Most members are contributing out of their own time and effort, we ask that you please be mindful of that while we try to solve some of the pressing issues in the library.
+- Yes.
+
+### Who is behind recharts?
+- Recharts maintainers are volunteers and are contributing their own time and effort. We ask that you please be mindful of that while we try to solve some of the pressing issues in the library.
