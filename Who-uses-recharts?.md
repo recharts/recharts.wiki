@@ -4,6 +4,7 @@ If you use recharts, don't be shy – [edit this page!](https://github.com/recha
 
 | Project/Company    | Logo |
 | -------- | ------- |
+| [React-Admin](https://marmelab.com/react-admin) | [<img width="250" alt="React-Admin-logo" src="https://marmelab.com/react-admin/img/ra-oe.svg">](https://github.com/marmelab/react-admin) |
 | [Tremor](https://www.tremor.so)  |   |
 | [Javidaan](https://javidaan.com) |   |
 | [Marblism](https://www.marblism.com/) | ![Marblism](https://i.imgur.com/EmSpVgY.png)    |
