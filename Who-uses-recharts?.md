@@ -4,6 +4,7 @@ If you use recharts, don't be shy – [edit this page!](https://github.com/recha
 
 | Project/Company    | Logo |
 | -------- | ------- |
+| [Job-Butler](https://jobbutler.live) | [<img width="250" alt="Job-Butler-logo" src="https://ik.imagekit.io/jobbutler/logos/logo-no-background.png?updatedAt=1744543035172">](https://github.com/wessleynyakaz/job-butler) |
 | [React-Admin](https://marmelab.com/react-admin) | [<img width="250" alt="React-Admin-logo" src="https://marmelab.com/react-admin/img/ra-oe.svg">](https://github.com/marmelab/react-admin) |
 | [Tremor](https://www.tremor.so)  |   |
 | [Javidaan](https://javidaan.com) |   |
