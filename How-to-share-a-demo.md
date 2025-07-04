@@ -23,3 +23,8 @@ What are some quick ways to create a demo and share it?
 1. Copy the "Editor URL" and paste it in your issue report
 
 ![image](https://github.com/user-attachments/assets/c80ed94c-c7e8-44ad-85d7-acb1a4c05b6e)
+
+## Other acceptable variants
+
+- Other sandbox providers are perfectly fine (Codesandbox for example)
+- Github repository is okay
