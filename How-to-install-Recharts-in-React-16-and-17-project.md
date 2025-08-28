@@ -62,3 +62,12 @@ The fix for this is to give npm a hint using `overrides` in your `package.json` 
 ```
 
 Also see an example project here: https://github.com/recharts/recharts-integ/tree/main/integrations/ts-react16
+
+Similarly but different with React 17 you will receive 
+```
+Attempted import error: 'useSyncExternalStore' is not exported from 'react' (imported as 'React').
+```
+
+To resolve do similar to the above but for your version of React 17
+
+https://github.com/recharts/recharts-integ/blob/main/integrations/ts4-react17/package.json#L34-L45
