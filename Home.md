@@ -2,9 +2,9 @@
 
 ## Storybook
 
-We are using Storybook as a place to deploy and update Recharts documentation - [Storybook link](https://recharts.org/en-US/storybook/).
+We are using Storybook as a place to deploy and update Recharts documentation - [Storybook link](https://recharts.github.io/en-US/storybook/).
 
-There is also API documentation available on https://recharts.org/en-US/api, and examples on https://recharts.org/en-US/examples.
+There is also API documentation available on https://recharts.github.io/en-US/api, and examples on https://recharts.github.io/en-US/examples.
 
 The https://github.com/recharts/recharts/issues tab also has a large amount of answered (and unanswered) questions, so you may find inspiration there too.
 
