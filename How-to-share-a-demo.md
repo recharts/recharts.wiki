@@ -2,9 +2,9 @@ When reporting a bug, we ask you to provide a demonstration of the problem. This
 
 What are some quick ways to create a demo and share it?
 
-## Start from recharts.org example
+## Start from recharts.github.io example
 
-1. Open https://recharts.org/en-US/examples
+1. Open https://recharts.github.io/en-US/examples
 1. Find an example that is the closest to the bug you have observed
 1. Click "Try the demo in StackBlitz"
 1. Modify the code so that the bug is visible
@@ -15,7 +15,7 @@ What are some quick ways to create a demo and share it?
 
 ## Start from Storybook example
 
-1. Open https://recharts.org/en-US/storybook
+1. Open https://recharts.github.io/en-US/storybook
 1. Find an example that is the closest to the bug you have observed
 1. Click "Open in StackBlitz" - it's a small icon in the toolbar on the top
 1. Modify the code so that the bug is visible
