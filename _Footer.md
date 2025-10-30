@@ -1,1 +1,1 @@
-https://recharts.org/
+https://recharts.github.io/
