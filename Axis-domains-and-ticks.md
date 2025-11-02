@@ -1,3 +1,5 @@
+To see source code of the examples check out https://recharts.github.io/guide/domainAndTicks/
+
 ## What is Axis domain and scale? And the Solar system example
 
 Axis domain is a fancy way of saying "stuff that shows on an axis".
@@ -37,8 +39,6 @@ and show on a chart:
 </ResponsiveContainer>
 ```
 
-Link to storybook: https://master--63da8268a0da9970db6992aa.chromatic.com/?path=/story/examples-barchart-solarsystem--mass-bar-chart
-
 Now the result is somewhat unsatisfactory:
 
 <img width="866" alt="image" src="https://github.com/recharts/recharts/assets/1100170/6101d00a-a9be-40da-b5d3-a2e0ab989b72">
@@ -61,13 +61,11 @@ Okay so we have a chart that is highly unsatisfactory. All we can see is the Sun
 
 ## Switching between axis type
 
-First, Recharts has default types but we can change then. If you switch the XAxis to `type='number'`, nothing shows up because the data is not numerical ("Saturn" doesn't convert to a number) and so there is nothing to display. You can do that as an exercise, I don't have a storybook for it.
+First, Recharts has default types but we can change then. If you switch the XAxis to `type='number'`, nothing shows up because the data is not numerical ("Saturn" doesn't convert to a number) and so there is nothing to display.
 
 If you switch YAxis to `type='category'` you get a different chart:
 
 <img width="871" alt="image" src="https://github.com/recharts/recharts/assets/1100170/335e07a2-e4f2-4b05-a521-1d6338af4ad6">
-
-Link to storybook: https://master--63da8268a0da9970db6992aa.chromatic.com/?path=/story/examples-barchart-solarsystem--mass-bar-chart-categorical-y
 
 It shows more stuff! Notice how the YAxis changed - it now treats every number as a literal value, independent of others. Ticks are not sorted, and not rounded.
 
@@ -87,8 +85,6 @@ Let's start by adding a domain prop like this: `<YAxis domain={[1e23, 1e25]} />`
 ```
 
 <img width="909" alt="image" src="https://github.com/recharts/recharts/assets/1100170/d3849ae5-f252-48ed-a84e-1b735b063e02">
-
-Link to storybook: https://master--63da8268a0da9970db6992aa.chromatic.com/?path=/story/examples-barchart-solarsystem--mass-bar-chart-custom-y-domain
 
 What this does is it will cut off the Sun bar (as it's "off the chart") and it will allow us to see the individual planets mass.
 
@@ -111,8 +107,6 @@ Here is what the result looks like:
 
 <img width="898" alt="image" src="https://github.com/recharts/recharts/assets/1100170/02d811c3-ce0a-4c00-98b7-d8a39c115298">
 
-Link to storybook: https://master--63da8268a0da9970db6992aa.chromatic.com/?path=/story/examples-barchart-solarsystem--mass-bar-chart-log-scale
-
 Note that the log scale has a bug where it requires one to set an explicit domain.
 
 Recharts will also allow to set a scale as a function using one of the d3-scales: https://d3js.org/d3-scale
@@ -133,8 +127,6 @@ function kgToYottagram(value: number): string {
 ```
 
 <img width="282" alt="image" src="https://github.com/recharts/recharts/assets/1100170/01861b21-2fdd-435e-8e24-908a8dd3f1de">
-
-Link to storybook: https://master--63da8268a0da9970db6992aa.chromatic.com/?path=/story/examples-barchart-solarsystem--mass-bar-chart-custom-ticks
 
 ## Dual axis
 
