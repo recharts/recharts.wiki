@@ -73,6 +73,8 @@ If you are [using yarn, you need to provide `resolutions` instead](https://class
 
 Also see an example project here: https://github.com/recharts/recharts-integ/blob/main/integrations/ts-react16-resolutions/package.json
 
+If you are creating a library and want to support both npm and yarn and React 16, you can put both `overrides` and `resolutions` in the same package.json and it will work fine: https://github.com/recharts/recharts-integ/blob/main/libraries/my-charts-react16/package.json
+
 ## React 17
 
 Similarly but different with React 17 you will receive 
