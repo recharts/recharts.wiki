@@ -44,6 +44,8 @@ npm error to accept an incorrect (and potentially broken) dependency resolution.
 
 This is because npm doesn't observe dependencies of dependencies when resolving versions.
 
+## Fix for npm
+
 The fix for this is to [give npm a hint using `overrides` in your `package.json` file](https://docs.npmjs.com/cli/v8/configuring-npm/package-json#overrides):
 
 ```json
@@ -62,6 +64,8 @@ See example project here: https://github.com/recharts/recharts-integ/blob/main/i
 
 Also note that the syntax for overrides changed sometime between node v22 and node v24. I found that this flat variant works in both versions so try that if you are running into problems.
 
+## Fix for yarn
+
 If you are [using yarn, you need to provide `resolutions` instead](https://classic.yarnpkg.com/lang/en/docs/selective-version-resolutions/):
 
 ```json
@@ -72,6 +76,8 @@ If you are [using yarn, you need to provide `resolutions` instead](https://class
 ```
 
 Also see an example project here: https://github.com/recharts/recharts-integ/blob/main/integrations/ts-react16-resolutions/package.json
+
+## npm + yarn
 
 If you are creating a library and want to support both npm and yarn and React 16, you can put both `overrides` and `resolutions` in the same package.json and it will work fine: https://github.com/recharts/recharts-integ/blob/main/libraries/my-charts-react16/package.json
 
