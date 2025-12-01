@@ -44,24 +44,36 @@ npm error to accept an incorrect (and potentially broken) dependency resolution.
 
 This is because npm doesn't observe dependencies of dependencies when resolving versions.
 
-The fix for this is to give npm a hint using `overrides` in your `package.json` file:
+The fix for this is to [give npm a hint using `overrides` in your `package.json` file](https://docs.npmjs.com/cli/v8/configuring-npm/package-json#overrides):
 
 ```json
   "overrides": {
-    "@reduxjs/toolkit": {
-      ".": "^1.9.7",
-      "dependencies": {
-        "react": "^16.8.x"
-      }
-    },
-    "react-redux": {
-      ".": "^8.1.3",
-      "react": "^16.8.x"
+    "recharts": {
+      "@reduxjs/toolkit": "^1.9.7",
+      "react-redux": "^8.1.3",
+      "redux": "^4.2.1",
+      "react": "^16.8.x",
+      "react-dom": "^16.8.x"
     }
   }
 ```
 
-Also see an example project here: https://github.com/recharts/recharts-integ/tree/main/integrations/ts-react16
+See example project here: https://github.com/recharts/recharts-integ/blob/main/integrations/ts-react16-overrides/package.json
+
+Also note that the syntax for overrides changed sometime between node v22 and node v24. I found that this flat variant works in both versions so try that if you are running into problems.
+
+If you are [using yarn, you need to provide `resolutions` instead](https://classic.yarnpkg.com/lang/en/docs/selective-version-resolutions/):
+
+```json
+  "resolutions": {
+    "react": "^16.8.x",
+    "react-dom": "^16.8.x"
+  }
+```
+
+Also see an example project here: https://github.com/recharts/recharts-integ/blob/main/integrations/ts-react16-resolutions/package.json
+
+## React 17
 
 Similarly but different with React 17 you will receive 
 ```
@@ -71,3 +83,14 @@ Attempted import error: 'useSyncExternalStore' is not exported from 'react' (imp
 To resolve do similar to the above but for your version of React 17
 
 https://github.com/recharts/recharts-integ/blob/main/integrations/ts4-react17/package.json#L34-L45
+
+## Why do I need to do any of this
+
+- redux-toolkit v1 supports React 16-17
+- redux-toolkit v2 supports React 18-19
+- Recharts supports React 16 - 19
+- So naturally to cover the full range, Recharts also supports redux-toolkit v1+v2
+
+The problem with both npm and yarn is that they will install the most recent peer dependency. There is no smart graph resolution, instead they just fail or install duplicate React versions. So you need to give them both a hint to install the one version behind - which is what the `overrides` and `resolutions` are doing.
+
+One day we will drop React16-17 support in Recharts and this installation problem will go away!
