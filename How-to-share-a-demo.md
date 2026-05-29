@@ -11,7 +11,7 @@ What are some quick ways to create a demo and share it?
 1. Click "Fork" and then "Share"
 1. Copy the "Editor URL" and paste it in your issue report
 
-<img width="1775" height="401" alt="image" src="https://github.com/user-attachments/assets/566d7fe7-9073-4c73-bfe3-e2b44ad7969d" />
+<img width="1413" height="515" alt="image" src="https://github.com/user-attachments/assets/47d8a998-c55e-4f32-b405-29618c61aad2" />
 
 ## Other acceptable variants
 
